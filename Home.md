@@ -14,7 +14,7 @@ By presenting to the player a simple instruction without much guidance to build 
   
   ## <b>Playtesting Notes</b>  
   
-  ### <b>Felicia</b>
+  ### <b>Name</b>
   
   <ul><li></li> 
     <li></li> 
