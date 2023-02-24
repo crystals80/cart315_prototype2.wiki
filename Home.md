@@ -2,7 +2,7 @@
 
 ## <b>Design Hypothesis</b>  
 
-By presenting to the player a simple instruction without much guidance to build a path, I believe that they can collect all the floating coins. So if I provide them the option to generate an unlimited amount of blocks, then the player will be able to create a path to collect the coins. With the creative freedom the player will be given to build their way, will the user try to pick up all the coins or will they give up on the coins that are higher up?  
+By presenting to the player a simple simulation with one solution to complete it, if I set a timer of 30 seconds, then will the player be able to complete the simulation without getting distracted?
 
 ## <b>List of questions for playtesters</b>
 <ol><li></li> 
