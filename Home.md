@@ -79,10 +79,7 @@ By presenting to the player a simple simulation with one solution to complete it
   ### <b>Player 4</b>
   
   <ul><li>went through the game like how I thought (walking/running from one platform to another without jumping/skipping)</li>
-    <li>Clear game: I didn't need to scan my surrounding as I had a full access to the scene (the platform's starting and ending points, the potions, the path to succeed the level)</li>
-    <li></li>
-    <li></li>
-    <li></li></ul>
+    <li>Clear game: I didn't need to scan my surrounding as I had full access to the scene (the platform's starting and ending points, the potions, the path to succeed the level)</li></ul>
 
   <b>Q&A</b>
   <ol><li>Collect potions to reach the endpoint</li>
@@ -99,27 +96,22 @@ By presenting to the player a simple simulation with one solution to complete it
   ### <b>Common Issues<b>
 
   <ul><li>Timer did not function (due to bugs)</li> 
-    <li></li> 
-    <li></li>
-    <li></li> 
-    <li></li> 
-    <li></li></ul>
+    <li>Counter doesn't work</li> 
+    <li>As long as the game objects I create have a collider, it will trigger a game over state over and over...</li></ul>
 
   ### <b>Suggestions or Improvements to make<b>
   
-  <ul><li></li> 
-    <li></li> 
-    <li></li>
-    <li></li> 
-    <li></li> 
-    <li></li></ul>
+  <ul><li>Make challenging game levels</li> 
+    <li>Add/Fix timer and counter</li> 
+    <li>Add more relief and depth to the platforms</li>
+    <li>Make the control less sensitive → move slower or restrict the movement or jumping options</li> 
+    <li>Create other paths giving players options to make strategies to get past the level</li> 
+    <li>Make paths come in different sizes</li></ul>
 
   ## <b>What did I learn?</b>
   
-  I was surprised ... 
+  I was surprised that the portal could be knocked down, that playtesters skip platform to platform rather than follow the built path and that the playtesters would try to jump as furthest as they can after arriving at the endpoint. There were many bugs, caused by one which made others malfunction with it. That said, I  will fix them and build a more challenging game with different levels of difficulty so that the player can strategize their way to the endpoint.
 
-  I will build ...
-
-  Overall, I learned that the prototype ...
+  Overall, I learned that the prototype has successfully distracted 75% of the playtesters, despite the potions not functioning properly (being pickup once going over it. I can conclude that with or without a timer players will get distracted and want to collect items before reaching the end of the game.
 
   
