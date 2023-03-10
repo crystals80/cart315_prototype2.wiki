@@ -65,9 +65,7 @@ By presenting to the player a simple simulation with one solution to complete it
   <ol><li>Collect the potions of course</li> 
     <li>Hmm the potions don't really speak to me since I find the design of the aspect a bit out of theme since there's the lego, potions and water but I understand that you were testing out things</li> 
     <li>I didn't know that it was a timed game since the timer is very discrete in the corner but I think it would make it a much more fun and challenging game, especially when it's about a running game</li>
-    <li>Controls are nice and smooth but it would be better if they had more control on the speed (slower and slightly harder to move fast to make better use of the potions)</li> 
-    <li></li> 
-    <li></li></ol> 
+    <li>Controls are nice and smooth but it would be better if they had more control on the speed (slower and slightly harder to move fast to make better use of the potions)</li></ol> 
 
   <b>Comments</b>
   <ul><em><li>This game has the potential for a really addicting racing or so game</li>
